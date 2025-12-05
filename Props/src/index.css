@@ -1,0 +1,51 @@
+/* Sayfayı ortala */
+.app-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #f5f5f5;
+}
+
+/* Kart kutusu */
+.card {
+  width: 330px;
+  padding: 20px;
+  border-radius: 16px;
+  background: white;
+  box-shadow: 0px 4px 18px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Hover efekti */
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.22);
+}
+
+/* Başlık */
+.title {
+  font-size: 20px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+/* Görsel ayarları */
+.product-image {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* Ürün bilgisi */
+.info {
+  margin-top: 15px;
+  font-size: 16px;
+  color: #444;
+}
+
+.info p {
+  margin: 5px 0;
+}
